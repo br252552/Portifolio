@@ -1,4 +1,14 @@
-# Meu Portfólio
+# Portfólio Profissional
 
+## Descrição
+Projeto do curso Técnico em Desenvolvimento de Sistemas.
 
-Projeto desenvolvido nas aulas de controle de versão com Git.
+## Tecnologias
+- HTML e CSS
+- Git e GitHub
+
+## Autor
+Bruno Martins
+
+## Como executar
+Abra index.html no navegador.
